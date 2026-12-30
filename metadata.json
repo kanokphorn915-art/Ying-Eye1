@@ -1,0 +1,8 @@
+{
+  "name": "Remix Ying Eyelash Extension",
+  "description": "ร้านต่อขนตาและจำหน่ายอุปกรณ์ดูแลขนตา Ying Eyelash Extension บริการต่อขนตาแบบธรรมชาติ วอลลุ่ม เส้นต่อเส้น เติมขนตา และถอดขนตาอย่างถูกวิธี พร้อมโค้ดแยก 3 ไฟล์ HTML, CSS และ JS",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

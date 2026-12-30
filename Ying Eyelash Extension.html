@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ying Eyelash Extension</title>
+  <meta name="description" content="ร้านต่อขนตาและจำหน่ายอุปกรณ์ดูแลขนตา Ying Eyelash Extension บริการต่อขนตาแบบธรรมชาติ วอลลุ่ม เส้นต่อเส้น เติมขนตา และถอดขนตาอย่างถูกวิธี">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600&family=Prompt:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">Ying Eyelash Extension</a>
+      <nav class="main-nav" aria-label="เมนูหลัก">
+        <a href="#catalog" data-filter-link="all">ทั้งหมด</a>
+        <a href="#catalog" data-filter-link="extension">ต่อขนตา</a>
+        <a href="#catalog" data-filter-link="maintenance">เติมและถอด</a>
+        <a href="#catalog" data-filter-link="care">อุปกรณ์ดูแล</a>
+        <a href="#about">เกี่ยวกับเรา</a>
+      </nav>
+      <button type="button" class="btn-primary header-cart-btn" id="openCartBtn" aria-label="เปิดตะกร้าสินค้า">
+        ตะกร้าสินค้า (<span id="cartCount">0</span>)
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <aside class="category-sidebar" aria-label="หมวดหมู่บริการและสินค้า">
+            <h2 class="sidebar-title">หมวดหมู่บริการและสินค้า</h2>
+            <ul class="category-list" id="sidebarCategoryList">
+              <li><button type="button" class="cat-btn active" data-category="all">บริการและสินค้าทั้งหมด</button></li>
+              <li><button type="button" class="cat-btn" data-category="natural">ต่อขนตาแบบธรรมชาติ</button></li>
+              <li><button type="button" class="cat-btn" data-category="volume">ต่อขนตาแบบวอลลุ่ม</button></li>
+              <li><button type="button" class="cat-btn" data-category="classic">ต่อขนตาแบบเส้นต่อเส้น</button></li>
+              <li><button type="button" class="cat-btn" data-category="refill">บริการเติมขนตา</button></li>
+              <li><button type="button" class="cat-btn" data-category="removal">บริการถอดขนตา</button></li>
+              <li><button type="button" class="cat-btn" data-category="care">อุปกรณ์ดูแลขนตา</button></li>
+            </ul>
+          </aside>
+
+          <div class="hero-banner">
+            <img src="src/assets/images/lash_classic_1798618364993.jpg" alt="บริการต่อขนตา Ying Eyelash Extension สวยเป็นธรรมชาติ" class="hero-bg-img">
+            <div class="hero-scrim" aria-hidden="true"></div>
+            <div class="hero-content">
+              <p class="hero-kicker">บริการต่อขนตาและอุปกรณ์ดูแลครบวงจร</p>
+              <h1>เผยเสน่ห์ดวงตาคู่สวย สบายตา มั่นใจได้ในทุกวัน</h1>
+              <p class="hero-desc">
+                ร้านต่อขนตาของเราพร้อมมอบความสวยงามให้ดวงตาของคุณดูโดดเด่นและมีเสน่ห์มากยิ่งขึ้น
+                ใช้วัสดุคุณภาพ ใส่ใจในทุกรายละเอียด และให้บริการอย่างพิถีพิถัน
+              </p>
+              <div class="hero-actions">
+                <a href="#catalog" class="btn-primary">เลือกดูบริการและสินค้า</a>
+                <a href="#about" class="btn-ghost-light">รู้จักร้านของเรา</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="trust-strip" aria-label="จุดเด่นของร้าน">
+          <div class="trust-item">
+            <span class="trust-num">01</span>
+            <div>
+              <strong>วัสดุคุณภาพ สบายตา</strong>
+              <p>คัดสรรขนตาน้ำหนักเบา ไม่ระคายเคืองตา</p>
+            </div>
+          </div>
+          <div class="trust-item">
+            <span class="trust-num">02</span>
+            <div>
+              <strong>ใส่ใจทุกรายละเอียด</strong>
+              <p>ออกแบบทรงขนตาให้เข้ากับรูปตาแต่ละบุคคล</p>
+            </div>
+          </div>
+          <div class="trust-item">
+            <span class="trust-num">03</span>
+            <div>
+              <strong>ราคาเป็นมิตร</strong>
+              <p>เหมาะสำหรับนักเรียน นักศึกษา และวัยทำงาน</p>
+            </div>
+          </div>
+          <div class="trust-item">
+            <span class="trust-num">04</span>
+            <div>
+              <strong>ประหยัดเวลาแต่งหน้า</strong>
+              <p>ตื่นมาก็สวยละมุน มั่นใจพร้อมออกจากบ้าน</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="catalog">
+      <div class="container">
+        <div class="catalog-header">
+          <div>
+            <h2>บริการและสินค้าของเรา</h2>
+            <p class="section-sub">เลือกดูรูปแบบการต่อขนตา บริการดูแล และผลิตภัณฑ์ทำความสะอาดขนตา</p>
+          </div>
+          <div class="catalog-controls">
+            <div class="search-wrap">
+              <label for="searchInput" class="sr-only">ค้นหาบริการหรือสินค้า</label>
+              <input type="search" id="searchInput" placeholder="ค้นหาต่อขนตา วอลลุ่ม เติมขนตา...">
+            </div>
+            <div class="sort-wrap">
+              <label for="sortSelect" class="sr-only">เรียงลำดับ</label>
+              <select id="sortSelect">
+                <option value="featured">เรียงตาม: แนะนำ</option>
+                <option value="price-asc">ราคา: ต่ำไปสูง</option>
+                <option value="price-desc">ราคา: สูงไปต่ำ</option>
+                <option value="popular">ยอดจอง/ยอดขายสูงสุด</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="ตัวกรองหมวดหมู่">
+          <button type="button" class="filter-tab active" data-group="all">ทั้งหมด</button>
+          <button type="button" class="filter-tab" data-group="extension">บริการต่อขนตา</button>
+          <button type="button" class="filter-tab" data-group="maintenance">บริการเติมและถอด</button>
+          <button type="button" class="filter-tab" data-group="care">อุปกรณ์ดูแลขนตา</button>
+        </div>
+
+        <p class="results-meta" id="resultsMeta">แสดง 6 รายการ</p>
+
+        <div class="product-grid" id="productGrid"></div>
+
+        <div class="empty-state hidden" id="emptyState">
+          <p>ไม่พบบริการหรือสินค้าที่ตรงกับคำค้นหา</p>
+          <button type="button" class="btn-secondary" id="resetFilterBtn">แสดงรายการทั้งหมด</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-media">
+            <img src="src/assets/images/lash_care_kit_1798618365433.jpg" alt="ชุดอุปกรณ์ดูแลขนตา Ying Eyelash Extension">
+          </div>
+          <div class="about-content">
+            <p class="about-kicker">เกี่ยวกับ Ying Eyelash Extension</p>
+            <h2>ออกแบบความสวยที่พอดีกับคุณ เป็นกันเองในราคาสบายกระเป๋า</h2>
+            <p>
+              ร้านต่อขนตาของเราพร้อมมอบความสวยงามให้ดวงตาของคุณดูโดดเด่นและมีเสน่ห์มากยิ่งขึ้น
+              ด้วยบริการต่อขนตาที่มีให้เลือกหลายรูปแบบ ใช้วัสดุที่มีคุณภาพ ใส่ใจในทุกรายละเอียด
+              และให้บริการอย่างพิถีพิถัน เพื่อให้ลูกค้าได้รับความสวยงามอย่างเป็นธรรมชาติ
+              สบายตา และมั่นใจในทุกวัน
+            </p>
+            <div class="audience-block">
+              <h3>เหมาะสำหรับใคร</h3>
+              <ul class="audience-list">
+                <li><strong>นักเรียนและนักศึกษา</strong> — เพิ่มความสดใสละมุนไปเรียนได้ทุกวัน ในราคาที่เข้าถึงได้</li>
+                <li><strong>วัยทำงาน</strong> — ช่วยประหยัดเวลาแต่งหน้ายามเช้า พร้อมลุคที่ดูเรียบร้อยและมั่นใจ</li>
+                <li><strong>ผู้หญิงทุกวัยที่รักความสวยงาม</strong> — ชื่นชอบการดูแลตัวเองและอยากเพิ่มเสน่ห์ให้ดวงตาอย่างเป็นธรรมชาติ</li>
+              </ul>
+            </div>
+            <div class="service-note">
+              <span>เปิดให้บริการทุกวัน 10:00 – 20:00 น.</span>
+              <span aria-hidden="true">·</span>
+              <span>ยินดีให้คำปรึกษาเรื่องทรงขนตาฟรีก่อนเริ่มทำ</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3 class="footer-brand">Ying Eyelash Extension</h3>
+        <p class="footer-desc">
+          ร้านต่อขนตาและจำหน่ายอุปกรณ์ดูแลขนตา บริการเป็นกันเอง ราคาเหมาะสม ใส่ใจความพึงพอใจของลูกค้าทุกคน
+        </p>
+      </div>
+      <div>
+        <h4>ประเภทบริการและสินค้า</h4>
+        <ul class="footer-links">
+          <li><a href="#catalog" data-filter-link="natural">ต่อขนตาแบบธรรมชาติ</a></li>
+          <li><a href="#catalog" data-filter-link="volume">ต่อขนตาแบบวอลลุ่ม</a></li>
+          <li><a href="#catalog" data-filter-link="classic">ต่อขนตาแบบเส้นต่อเส้น</a></li>
+          <li><a href="#catalog" data-filter-link="refill">บริการเติมขนตา</a></li>
+          <li><a href="#catalog" data-filter-link="removal">บริการถอดขนตา</a></li>
+          <li><a href="#catalog" data-filter-link="care">จำหน่ายอุปกรณ์ดูแลขนตา</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>ข้อมูลติดต่อและการจอง</h4>
+        <p class="footer-meta">เปิดบริการทุกวัน: 10:00 – 20:00 น.</p>
+        <p class="footer-meta">รองรับชำระที่ร้าน · โอนพร้อมเพย์ · เก็บเงินปลายทาง (อุปกรณ์)</p>
+        <p class="footer-meta copyright">&copy; 2026 Ying Eyelash Extension. สงวนลิขสิทธิ์</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-backdrop hidden" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="ปิดหน้าต่าง">&times;</button>
+      <div class="modal-body" id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- Cart Slide-Over Drawer -->
+  <div class="drawer-backdrop hidden" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+    <aside class="drawer-panel">
+      <div class="drawer-header">
+        <h2 id="cartTitle">ตะกร้าบริการและสินค้า</h2>
+        <button type="button" class="modal-close" id="closeCartBtn" aria-label="ปิดตะกร้า">&times;</button>
+      </div>
+      <div class="drawer-body" id="cartBody"></div>
+    </aside>
+  </div>
+
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
